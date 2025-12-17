@@ -1,4 +1,5 @@
 # event-based-sda
 Calibration and framing camera alignment for event-based camera SDA applications
+
 _Acknowledgements:_ I would like to thank the Silliman Mellon Senior Research Grant committee, May Hyman of Cloudstone Innovations, and the SDA TAP Lab for their financial support of data acquisition for this project. I would also like to thank Dr. Pauline Arriaga for invaluable guidance and encouragement throughout this semester, Dr. Malena Rice for taking me on as an advisee and consistent support, and Dr.'s Blair Rossetti and Rees McNally for their assistance in understanding Areté tools. In addition, this work has made use of data from the European Space Agency (ESA) mission {\it Gaia} (\url{https://www.cosmos.esa.int/gaia}), processed by the {\it Gaia}
 Data Processing and Analysis Consortium (DPAC, \url{https://www.cosmos.esa.int/web/gaia/dpac/consortium}). Funding for the DPAC has been provided by national institutions, in particular the institutions participating in the {\it Gaia} Multilateral Agreement.
